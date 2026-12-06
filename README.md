@@ -60,8 +60,8 @@ You switch between three pages from the sidebar.
 ### Run locally
 
 ```bash
-git clone https://github.com/Estifanos-Wassie/app.git
-cd app
+git clone https://github.com/Estifanos-Wassie/diabetes-health-dashboard.git
+cd diabetes-health-dashboard
 pip install -r requirements.txt
 streamlit run app.py
 ```
@@ -77,7 +77,7 @@ The repo includes a dev container. Open it in a Codespace and it installs the re
 ## 📁 Project Structure
 
 ```
-app/
+diabetes-health-dashboard/
 ├── .devcontainer/
 │   └── devcontainer.json   # Codespaces / dev container setup
 ├── app.py                  # Streamlit dashboard
